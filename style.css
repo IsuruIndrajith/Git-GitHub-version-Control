@@ -1,0 +1,64 @@
+/* styles.css — minimal and clean */
+:root {
+  --bg: #f7f8fb;
+  --card: #ffffff;
+  --accent: #2c7be5;
+  --muted: #6b7280;
+  --radius: 12px;
+}
+
+* { box-sizing: border-box; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+
+body {
+  margin: 0;
+  background: linear-gradient(180deg, var(--bg), #eef2f7);
+  color: #111827;
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+header, main, footer {
+  max-width: 720px;
+  width: 100%;
+  background: var(--card);
+  padding: 22px;
+  border-radius: var(--radius);
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+  margin-bottom: 14px;
+}
+
+header h1 {
+  margin: 0 0 6px 0;
+  color: var(--accent);
+  font-size: 1.6rem;
+}
+
+.subtitle {
+  margin: 0;
+  color: var(--muted);
+}
+
+h2 { margin-top: 0; }
+
+#demo {
+  padding: 12px;
+  background: #f3f5f9;
+  border-radius: 8px;
+  color: #0f172a;
+}
+
+button {
+  margin-top: 10px;
+  padding: 8px 14px;
+  border: none;
+  background: var(--accent);
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover { transform: translateY(-1px); }
+footer { text-align: center; font-size: 0.85rem; color: var(--muted); }

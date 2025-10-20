@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Git Practice Page</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Git & GitHub Practice</h1>
+    <p class="subtitle">Check commits, identity, branches — the whole thing.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Instructions</h2>
+      <ol>
+        <li>Open terminal in this folder.</li>
+        <li>Run the Git commands provided in the README or below.</li>
+        <li>Make changes, commit, and inspect commit author info.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Quick Demo Content</h2>
+      <p id="demo">This page is here so you have something to edit and commit.</p>
+      <button id="change">Edit text and commit</button>
+    </section>
+  </main>
+
+  <footer>
+    <small>Made for Git practice • Good luck 👍</small>
+  </footer>
+
+  <script>
+    // tiny script to change the demo text — useful for making a small change before committing
+    document.getElementById('change').addEventListener('click', () => {
+      const p = document.getElementById('demo');
+      p.textContent = 'Edited on ' + new Date().toLocaleString();
+      alert('Text changed — now save the file and commit with Git!');
+    });
+  </script>
+</body>
+</html>
